@@ -1,6 +1,6 @@
 /**
  * PORTFOLIO JAVASCRIPT LOGIC - NGUYEN TUAN DAT
- * Marketing Leader & AI Automation Specialist
+ * Marketing Executive
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     vi: {
       navAbout: 'Giới thiệu',
       navSkills: 'Năng lực',
-      navWebApps: '28 Web Apps',
+      navWebApps: '4 Web Apps',
       navPortfolio: 'Dự án Media',
       navVideos: '50+ Video',
       heroBtnVideos: 'Xem 50+ Video Dự Án',
@@ -42,12 +42,8 @@ document.addEventListener('DOMContentLoaded', () => {
       vModalPrevText: 'Video Trước',
       vModalNextText: 'Video Sau',
       vModalPlaylistTitle: 'Danh sách video đang chọn:',
-      navServices: 'Gói Dịch Vụ',
-      navWorkflow: 'Quy Trình',
       navTestimonials: 'Đánh Giá',
-      navAi: 'AI & Ebook',
       navExp: 'Kinh nghiệm',
-      navWhyMe: 'Thế mạnh',
       navFaq: 'Hỏi Đáp',
       navContact: 'Liên hệ',
       navCvText: 'Tải CV (PDF)',
@@ -55,12 +51,12 @@ document.addEventListener('DOMContentLoaded', () => {
       heroRecruiterText: 'Dành Cho Tuyển Dụng (30s Brief)',
       navStatusText: 'Open to Work',
       
-      heroBadge: 'Senior Creative Designer & Visual Marketing Lead • Sẵn Sàng Nhận Dự Án & Remote Global',
+      heroBadge: 'Marketing Executive | Visual Content, Ad Creative & B2B Marketing • Sẵn Sàng Ứng Tuyển',
       heroGreeting: 'Xin chào, tôi là',
       roleLabel: 'Chuyên môn: ',
-      heroDesc: 'Chuyên gia <strong>Visual Design, Ad Creative & Product Landing Page</strong> với hơn 10 năm kinh nghiệm tối ưu tỷ lệ chuyển đổi (CRO), <strong>chuyên sâu thiết kế Website WordPress & phát triển Web3 bằng vibe Code</strong> cho thị trường quốc tế (US, UK, AU...) và các thương hiệu <strong>eCommerce, B2B & Công nghệ AI/SaaS</strong>. Năng lực tự chủ vượt trội: sản xuất <strong>30 - 40 Ad Creatives chất lượng cao/tháng (tùy độ phức tạp của sản phẩm)</strong> và hoàn thiện trọn gói <strong>Landing Page / Website trong 2 - 3 ngày</strong> với bộ công cụ <strong>Photoshop, Canva, CapCut, WordPress, vibe Code & Sức mạnh Trí tuệ nhân tạo (ChatGPT, Gemini, Flow)</strong>, đồng thời không ngừng mở rộng nghiên cứu <strong>Premiere Pro, Illustrator, Figma</strong>.',
+      heroDesc: 'Chuyên gia <strong>Visual Design, Ad Creative & Product Landing Page</strong> với hơn 10 năm kinh nghiệm tối ưu tỷ lệ chuyển đổi (CRO), <strong>chuyên sâu thiết kế Website WordPress & phát triển Web3 bằng vibe Code</strong> cho thị trường quốc tế (US, UK, AU...) và các thương hiệu <strong>eCommerce, B2B & Công nghệ SaaS</strong>. Năng lực tự chủ vượt trội: sản xuất <strong>30 - 40 Ad Creatives chất lượng cao/tháng (tùy độ phức tạp của sản phẩm)</strong> và hoàn thiện trọn gói <strong>Landing Page / Website trong 2 - 3 ngày</strong> với bộ công cụ <strong>Photoshop, Canva, CapCut, WordPress, vibe Code</strong>, đồng thời không ngừng mở rộng nghiên cứu <strong>Premiere Pro, Illustrator, Figma</strong>.',
       heroBtn1: 'Xem Dự Án Thiết Kế',
-      heroBtn2: 'Xem 28 Web & Web3 Thực Tế',
+      heroBtn2: 'Xem 4 Web & Web3 Thực Tế',
       heroBtn3: 'Tải CV (PDF)',
       
       stat1Label: 'Ad Creatives / Tháng (Tùy độ khó)',
@@ -68,125 +64,73 @@ document.addEventListener('DOMContentLoaded', () => {
       stat3Label: 'Website & Nền Tảng Live',
       stat4Label: 'Năm Kinh Nghiệm Thực Chiến',
       
-      avatarSub: '<i class="fa-solid fa-globe"></i> Senior Creative Designer & Visual Lead',
+      avatarSub: '<i class="fa-solid fa-globe"></i> Marketing Executive',
       cardFeatTitle1: 'Performance Ad Creatives',
       cardFeatDesc1: 'Tối ưu CTR cho Meta, TikTok, Instagram (US, UK, AU, VN)',
       cardFeatTitle2: 'Thiết Kế Web WordPress & Web3 vibe Code',
       cardFeatDesc2: 'Chuẩn SEO, WooCommerce, DApp Web3 & Tối ưu CRO',
-      cardFeatTitle3: 'Kể Chuyện Trực Quan & Đột Phá AI',
-      cardFeatDesc3: 'Chuyển hóa tính năng phức tạp thành hình ảnh chuyển đổi cao',
       cardStatusBadge: '<i class="fa-solid fa-circle-check"></i> Sẵn sàng làm việc Remote 100% | 8:00 - 17:00',
       
       clientsLabel: '<i class="fa-solid fa-certificate"></i> <span>Các Thương Hiệu & Doanh Nghiệp Đã Từng Hợp Tác Thực Tế</span>',
       aboutTag: '<i class="fa-solid fa-crosshairs"></i> Năng Lực Cốt Lõi',
       aboutTitle: 'Tư Duy Thẩm Mỹ Chuẩn Quốc Tế & Tối Ưu Chuyển Đổi',
-      aboutSubtitle: 'Đáp ứng trọn vẹn yêu cầu vị trí Senior Creative Designer, Chuyên gia Web WordPress & Web3 vibe Code',
+      aboutSubtitle: 'Đáp ứng yêu cầu vị trí Marketing Executive: nội dung, thiết kế quảng cáo và marketing B2B',
       aboutCardTitle1: 'Sản Xuất 30 - 40 Ad Creatives / Tháng',
-      aboutCardDesc1: 'Am hiểu sâu sắc tâm lý thị giác và thị hiếu tiêu dùng phương Tây (US, UK, AU...). Tự chủ xây dựng Moodboard, sáng tạo Visual Hook giữ chân người xem trong 3 giây đầu, sản xuất <strong>30 - 40 ấn phẩm quảng cáo chất lượng cao/tháng</strong> (tùy mức độ phức tạp), tối ưu đa định dạng (1:1, 4:5, 9:16) cho Facebook Feed, Instagram, TikTok và sàn TMĐT.',
+      aboutCardDesc1: 'Am hiểu sâu sắc tâm lý thị giác và thị hiếu tiêu dùng phương Tây (US, UK, AU...). Tự chủ xây dựng Moodboard, sáng tạo Visual Hook giữ chân người xem trong 3 giây đầu, sản xuất <strong>30 - 40 ấn phẩm quảng cáo chất lượng cao/tháng</strong> (tùy mức độ phức tạp), tối ưu đa định dạng (1:1, 4:5, 9:16) cho Instagram, TikTok và sàn TMĐT.',
       aboutCardTitle2: 'Chuyên Sâu Web WordPress & Web3 (vibe Code)',
       aboutCardDesc2: 'Kinh nghiệm thực chiến thiết kế và phát triển <strong>Website WordPress chuẩn SEO, tốc độ cao, WooCommerce bán hàng</strong> và xây dựng <strong>Giao diện Web3 / DApp hiện đại bằng vibe Code</strong>: giao diện Glassmorphism mượt mà, tối ưu chuyển đổi (CRO) và tương thích 100% mọi thiết bị.',
-      aboutCardTitle3: 'Tư Duy Kể Chuyện B2B, eCommerce & Công Nghệ AI',
-      aboutCardDesc3: 'Thế mạnh đặc biệt trong việc “thấu hiểu tính năng kỹ thuật phức tạp” của các sản phẩm SaaS & AI Tech để chuyển hóa thành <strong>thông điệp hình ảnh rõ ràng, giàu cảm xúc và kích thích đăng ký sử dụng</strong>.',
       
       skillsTag: 'Hệ Sinh Thái Kỹ Năng & Công Cụ',
       skillsTitle: 'Hệ Sinh Thái Kỹ Năng & Công Cụ Sáng Tạo',
-      skillsSubtitle: 'Sự kết hợp giữa Photoshop, Canva, CapCut, WordPress, Web3 (vibe Code) và Sức mạnh Đột phá của AI (ChatGPT, Gemini, Flow)',
+      skillsSubtitle: 'Sự kết hợp giữa Photoshop, Canva, CapCut, WordPress, Web3 (vibe Code)',
       skillCat1Title: 'Ad Creative & Hiệu Suất (CRO)',
       skillCat2Title: 'Web WordPress & Web3 (vibe Code)',
-      skillCat3Title: 'Photoshop, Canva, CapCut & AI Superpower',
+      skillCat3Title: 'Photoshop, Canva & CapCut',
       
       webAppsTag: '<i class="fa-solid fa-rocket"></i> Live Web Showcase',
-      webAppsTitle: 'Hệ Thống 28 Website & Web App Đã Triển Khai',
-      webAppsSubtitle: 'Toàn bộ 28 nền tảng Web App, Landing Page AI, Khóa học và Hệ thống Doanh nghiệp đang vận hành thực tế',
+      webAppsTitle: 'Hệ Thống Website & Web App Tiêu Biểu',
+      webAppsSubtitle: 'Các nền tảng Web App và Hệ thống Doanh nghiệp tiêu biểu đang vận hành thực tế',
       
       portfolioTag: 'Showcase Thực Tế',
       portfolioTitle: 'Bộ Sưu Tập Dự Án & Tác Phẩm Nổi Bật',
       portfolioSubtitle: 'Nhấp vào từng dự án để xem chi tiết bối cảnh, giải pháp và hình ảnh độ nét cao',
       
-      servicesTag: '<i class="fa-solid fa-gem"></i> Gói Dịch Vụ & Hợp Tác',
-      servicesTitle: 'Giải Pháp Thiết Kế Chuyên Nghiệp Theo Yêu Cầu',
-      servicesSubtitle: 'Dành cho các Doanh nghiệp, Thương hiệu eCommerce và Agency cần giải pháp hình ảnh chất lượng cao',
-      pkg1Title: 'Performance Ads & Social Media',
-      pkg1Desc: 'Sản xuất hình ảnh quảng cáo đa kích thước (1:1, 4:5, 9:16) tối ưu chỉ số CTR, tăng tỷ lệ chuyển đổi cho chiến dịch Meta, TikTok & sàn TMĐT.',
-      pkg2Title: 'Web WordPress, Web3 & Landing Page',
-      pkg2Desc: 'Thiết kế trọn gói Website WordPress chuẩn SEO, phát triển giao diện Web3/DApp hiện đại bằng vibe Code và Landing Page tối ưu tỷ lệ chuyển đổi (CRO).',
-      pkg3Title: 'Bộ Nhận Diện & Profile B2B',
-      pkg3Desc: 'Thiết kế Profile doanh nghiệp, Catalogue sản phẩm, Bộ ấn phẩm đấu thầu dự án chuẩn quy cách in ấn CMYK sắc nét, sang trọng.',
-      pkg4Title: 'Creative Lead & AI Retainer',
-      pkg4Desc: 'Đồng hành dài hạn phụ trách toàn bộ hệ thống hình ảnh, xây dựng quy trình ứng dụng AI tự động hóa và nâng tầm nhận diện thương hiệu.',
       
-      guar1Title: '100% Đúng Deadline',
-      guar1Desc: 'Bàn giao chuẩn tiến độ cam kết, không làm gián đoạn kế hoạch chạy Ads của doanh nghiệp.',
-      guar2Title: 'Tối Ưu Chuyển Đổi',
-      guar2Desc: 'Mỗi thiết kế đều dựa trên dữ liệu và insight khách hàng, hướng thẳng tới mục tiêu doanh thu.',
-      guar3Title: 'Bảo Mật Tuyệt Đối',
-      guar3Desc: 'Sẵn sàng ký cam kết bảo mật (NDA), bảo vệ toàn bộ dữ liệu dự án và kế hoạch kinh doanh.',
-      guar4Title: 'Chỉnh Sửa Nhanh Trong 24h',
-      guar4Desc: 'Tiếp nhận phản hồi và xử lý tinh chỉnh nhanh chóng, đảm bảo trải nghiệm hợp tác tốt nhất.',
       
-      workflowTag: '<i class="fa-solid fa-diagram-project"></i> Quy Trình Làm Việc',
-      workflowTitle: '5 Bước Thiết Kế Chuẩn Hóa & Bàn Giao Nhanh',
-      workflowSubtitle: 'Quy trình làm việc minh bạch, tinh gọn, đảm bảo chất lượng và đúng tiến độ từng ngày',
-      step1Title: 'Tiếp Nhận Brief & Phân Tích',
-      step1Desc: 'Thấu hiểu sản phẩm, chân dung khách hàng mục tiêu, đối thủ cạnh tranh và mục tiêu cốt lõi của chiến dịch.',
-      step2Title: 'Lên Concept & Visual Hook',
-      step2Desc: 'Định hình phong cách hình ảnh, hệ màu sắc nhận diện và các góc nhìn trực quan kích thích sự tò mò của người xem.',
-      step3Title: 'Thiết Kế Đồ Họa & AI Tốc Độ',
-      step3Desc: 'Thực thi hoàn thiện trên Photoshop & Canva, kết hợp công cụ AI (ChatGPT, Gemini, Flow) tăng tốc độ x3 lần.',
-      step4Title: 'Tinh Chỉnh Theo Feedback',
-      step4Desc: 'Tiếp nhận góp ý trực tiếp từ khách hàng / Marketer và xử lý tinh chỉnh nhanh chóng trong vòng 24 giờ.',
-      step5Title: 'Bàn Giao Trọn Gói File Gốc',
-      step5Desc: 'Bàn giao đầy đủ file gốc (PSD/Canva Link), file ảnh nén chuẩn web (WebP/PNG) và file in ấn CMYK sắc nét.',
       
       testimonialsTag: '<i class="fa-solid fa-comments"></i> Đánh Giá Thực Tế',
       testimonialsTitle: 'Nhận Xét Từ Các Doanh Nghiệp & Đối Tác',
       testimonialsSubtitle: 'Những phản hồi chân thực về tốc độ bàn giao, tư duy thẩm mỹ và hiệu quả kinh doanh',
       testi1Quote: '"Đạt có khả năng tự chủ rất cao. Em tự xuống xưởng đóng tàu chụp ảnh, quay video thực tế và thiết kế toàn bộ hệ thống catalogue, banner, quản trị 4 website. Nhờ đó, phòng kinh doanh duy trì đều đặn 30 - 50 cuộc gọi B2B chất lượng mỗi tháng từ kênh online."',
       testi2Quote: '"Các chủ đề sức khỏe sinh sản vốn rất khô khan và nhạy cảm, nhưng qua các infographic và visual của bạn Đạt, thông tin trở nên rất gần gũi, văn minh. Tương tác tự nhiên của Fanpage tăng hơn 140%, giúp chúng tôi thu hút nhiều người đến tư vấn hơn."',
-      testi3Quote: '"Làm việc với Đạt rất yên tâm về deadline. Thiết kế Ad Creative mỹ phẩm và hàng tiêu dùng rất bắt mắt, làm nổi bật được chất kem và công dụng sản phẩm. Chỉ số CTR trên TikTok Ads và Meta Ads được cải thiện rõ rệt sau khi đổi bộ visual mới."',
+      testi3Quote: '"Làm việc với Đạt rất yên tâm về deadline. Thiết kế Ad Creative mỹ phẩm và hàng tiêu dùng rất bắt mắt, làm nổi bật được chất kem và công dụng sản phẩm. Chỉ số CTR trên TikTok được cải thiện rõ rệt sau khi đổi bộ visual mới."',
       
-      aiTag: 'Sức Mạnh AI & Sản Phẩm Số',
-      aiTitle: 'Sản Phẩm Số & Hệ Thống Tự Động Hóa Bằng AI',
-      aiSubtitle: 'Đóng gói tri thức thực chiến thành sản phẩm có thể chuyển giao và mở rộng quy mô',
       
       expTag: '<i class="fa-solid fa-timeline"></i> Hành Trình Nghề Nghiệp',
       expTitle: '10+ Năm Kinh Nghiệm Thực Chiến Đa Ngành',
-      expSubtitle: 'Từ Quản lý Marketing, Thiết kế Đồ họa, SEO chuyên sâu đến Xây dựng Hệ sinh thái AI',
+      expSubtitle: 'Từ Quản lý Marketing, Thiết kế Đồ họa, SEO chuyên sâu đến Xây dựng Hệ sinh thái số',
       
-      whyMeTag: '<i class="fa-solid fa-circle-check"></i> Độ Tương Thích Tuyệt Đối',
-      whyMeTitle: 'Tại Sao Tôi Là Mảnh Ghép Hoàn Hảo Cho Doanh Nghiệp?',
-      whyMeSubtitle: 'Cam kết trực tiếp về Khối lượng Deliverables, Tốc độ Bàn giao và Chất lượng Chuyển đổi',
-      whyMeCardTitle1: 'Đảm Bảo 30 - 40 Ad Creatives / Tháng & 2-3 Ngày / Landing Page',
-      whyMeCardDesc1: 'Nhờ việc làm chủ <strong>Photoshop, Canva, CapCut kết hợp các công cụ AI thế hệ mới (ChatGPT, Gemini, Flow)</strong>, tôi hoàn toàn tự tin duy trì tiến độ sản xuất <strong>30 - 40 ấn phẩm quảng cáo chất lượng cao mỗi tháng (tùy mức độ phức tạp)</strong> và hoàn thiện trọn gói Product Landing Page chỉ trong 2 - 3 ngày.',
       
       faqTag: '<i class="fa-solid fa-circle-question"></i> Hỏi Đáp Thường Gặp',
       faqTitle: 'Câu Hỏi Thường Gặp Khi Hợp Tác & Tuyển Dụng',
       faqSubtitle: 'Giải đáp nhanh các thắc mắc về tiến độ bàn giao, quy cách file và hình thức làm việc',
-      faq1Q: '<i class="fa-solid fa-clock" style="color: var(--primary); margin-right: 0.5rem;"></i> Thời gian hoàn thiện và bàn giao 1 thiết kế là bao lâu?',
-      faq1A: 'Đối với các ấn phẩm Ad Creative (Facebook, TikTok, Instagram Feed/Story), thời gian bàn giao thông thường từ <strong>24h - 48h</strong>. Đối với thiết kế trọn gói Website WordPress, Web3 hoặc Hồ sơ năng lực B2B, thời gian hoàn thiện từ <strong>2 - 3 ngày làm việc</strong>.',
       faq2Q: '<i class="fa-solid fa-pen-nib" style="color: #8b5cf6; margin-right: 0.5rem;"></i> Quy trình chỉnh sửa sau khi nhận bản thiết kế đầu tiên như thế nào?',
       faq2A: 'Tôi tiếp nhận góp ý chi tiết từ phía bạn hoặc đội ngũ Marketing và phản hồi xử lý tinh chỉnh nhanh chóng <strong>trong vòng 24 giờ</strong>, đảm bảo ấn phẩm cuối cùng đạt sự hài lòng cao nhất và sẵn sàng chạy chiến dịch.',
       faq3Q: '<i class="fa-solid fa-file-zipper" style="color: #10b981; margin-right: 0.5rem;"></i> Tôi sẽ nhận được những định dạng file nào khi bàn giao?',
       faq3A: 'Bạn sẽ nhận được trọn gói: <strong>File gốc thiết kế (PSD có phân layer rõ ràng / Canva Pro link)</strong>, mã nguồn Web / vibe Code / WordPress backup, file ảnh WebP/PNG chuẩn RGB và file in ấn PDF Print CMYK 300DPI.',
       faq4Q: '<i class="fa-solid fa-globe" style="color: #f59e0b; margin-right: 0.5rem;"></i> Bạn có thể làm việc Remote toàn thời gian cho thị trường Global (US/UK/AU) không?',
       faq4A: 'Hoàn toàn có. Tôi có kinh nghiệm làm việc độc lập và tự chủ cao, sẵn sàng phối hợp làm việc Remote 100% trong khung giờ hành chính <strong>08:00 - 17:00 (Thứ 2 - Thứ 6)</strong>, giao tiếp tiếng Anh tốt và am hiểu tâm lý thị trường phương Tây.',
-      faq5Q: '<i class="fa-solid fa-handshake" style="color: #06b6d4; margin-right: 0.5rem;"></i> Hình thức hợp tác và thanh toán như thế nào?',
-      faq5A: 'Đối với dự án theo gói: Tạm ứng 50% khi thống nhất Brief/Concept và thanh toán 50% còn lại khi bàn giao trọn gói file gốc. Đối với vị trí Full-time hoặc Retainer theo tháng: Ký hợp đồng dịch vụ / thử việc và nhận thanh toán định kỳ hàng tháng.',
       
       contactTag: 'Kết Nối Ngay',
-      contactTitle: 'Bạn Đang Tìm Kiếm Senior Graphic Designer Hay Creative Lead?',
+      contactTitle: 'Bạn Đang Tìm Kiếm Marketing Executive Cho Đội Ngũ Của Mình?',
       contactSubtitle: 'Hãy cùng trao đổi để xem cách tôi có thể tạo ra đột phá tăng trưởng cho doanh nghiệp của bạn!',
       
-      eduCertTitle: 'Bằng Cấp, Chứng Nhận Chuyên Ngành & Trình Độ Ngoại Ngữ',
+      eduCertTitle: 'Bằng Cấp & Chứng Nhận Chuyên Ngành',
       eduCertSubtitle: 'Hồ sơ năng lực được bảo chứng qua đào tạo bài bản, chứng chỉ chuyên môn và kinh nghiệm thực chiến đa ngành',
       ecc1Title: 'Trung Cấp Quản Trị Mạng',
       ecc1Desc: 'Trường Trung cấp Kinh tế Kỹ thuật Vạn Tường (2008–2010). Toàn bộ năng lực thiết kế và Marketing hiện tại đến từ tự học và thực chiến hơn 6 năm.',
       ecc2Title: 'Digital Marketing & Tối Ưu Chuyển Đổi (CRO)',
-      ecc2Desc: 'Chứng nhận chuyên sâu về Quản trị chiến dịch Performance, Facebook Ads, Google Search & Display, Tối ưu phễu chuyển đổi Landing Page & UI/UX.',
-      ecc3Title: 'Prompt Engineering & AI Automation Specialist',
-      ecc3Desc: 'Tác giả 3 Ebook ứng dụng AI (ChatGPT, Gemini, Midjourney) trong sáng tạo nội dung & tự động hóa quy trình sản xuất ấn phẩm tốc độ cao x5 lần.',
-      ecc4Title: 'Professional Working English (Thị Trường Global)',
-      ecc4Desc: 'Khả năng đọc hiểu tài liệu chuyên môn, nghiên cứu insight khách hàng phương Tây (US, UK, AU) và làm việc trực tiếp với Marketer, Product Owner quốc tế.',
+      ecc2Desc: 'Chứng nhận chuyên sâu về Quản trị chiến dịch Performance, Tối ưu phễu chuyển đổi Landing Page & UI/UX.',
       skillLearningBadge: '<i class="fa-solid fa-book-open"></i> Mới bắt đầu học — chưa dùng trong dự án thực tế',
       skillLearningTools: 'Premiere Pro • Illustrator • Figma',
       quickChipsLabel: 'Chọn nhanh nhu cầu hợp tác:',
@@ -197,22 +141,18 @@ document.addEventListener('DOMContentLoaded', () => {
       rcCard1Modality: '<strong>Hình thức:</strong> Full-time (TP.HCM hoặc Hybrid) | Remote 100% (Toàn quốc & Global: US, UK, AU)',
       rcCard1Avail: '<strong>Thời gian nhận việc:</strong> <span class="text-highlight">Sẵn sàng nhận việc ngay (Immediate Available)</span>',
       rcCard2Title: '5 Lợi Thế Cạnh Tranh Vượt Trội (Value Propositions)',
-      rcCard3Title: 'Bằng Cấp, Chứng Chỉ & Trình Độ Ngoại Ngữ',
+      rcCard3Title: 'Bằng Cấp & Chứng Chỉ',
       rcCert1Title: 'Trung Cấp Quản Trị Mạng',
       rcCert1Sub: 'Trường TCKTKT Vạn Tường (2008–2010) • Tự học & thực chiến Graphic/Marketing 6+ năm',
       rcCert2Title: 'Chứng Chỉ Digital Marketing & Tối Ưu CRO',
-      rcCert2Sub: 'Quản trị chiến dịch Performance, Facebook Ads, Google Ads & SEO',
-      rcCert3Title: 'Chứng Nhận Tự Động Hóa AI & Prompting',
-      rcCert3Sub: 'Tác giả 3 Ebook AI & Hệ thống Agent tự động hóa sáng tạo nội dung',
-      rcCert4Title: 'Professional Working English',
-      rcCert4Sub: 'Tự tin làm việc & giao tiếp trực tiếp với khách hàng quốc tế',
+      rcCert2Sub: 'Quản trị chiến dịch Performance & SEO',
 
       toastLangSwitched: 'Đã chuyển sang Tiếng Việt 🇻🇳'
     },
     en: {
       navAbout: 'About',
       navSkills: 'Skills',
-      navWebApps: '28 Web Apps',
+      navWebApps: '4 Web Apps',
       navPortfolio: 'Media Projects',
       navVideos: '50+ Videos',
       heroBtnVideos: 'View 50+ Project Videos',
@@ -232,12 +172,8 @@ document.addEventListener('DOMContentLoaded', () => {
       vModalPrevText: 'Previous Video',
       vModalNextText: 'Next Video',
       vModalPlaylistTitle: 'Currently Active Playlist:',
-      navServices: 'Services',
-      navWorkflow: 'Workflow',
       navTestimonials: 'Reviews',
-      navAi: 'AI & Ebooks',
       navExp: 'Experience',
-      navWhyMe: 'Strengths',
       navFaq: 'FAQ',
       navContact: 'Contact',
       navCvText: 'Download CV (PDF)',
@@ -245,138 +181,86 @@ document.addEventListener('DOMContentLoaded', () => {
       heroRecruiterText: 'Recruiter 30s Executive Brief',
       navStatusText: 'Open to Work',
       
-      heroBadge: 'Senior Creative Designer & Visual Marketing Lead • Global & Remote Ready',
+      heroBadge: 'Marketing Executive | Visual Content, Ad Creative & B2B Marketing • Open To Work',
       heroGreeting: 'Hello, I am',
       roleLabel: 'Expertise: ',
-      heroDesc: 'Senior <strong>Visual Designer, Ad Creative & Product Landing Page Specialist</strong> with 10+ years of expertise in CRO, <strong>specialized in WordPress Website Design & Web3 vibe Code Development</strong> for Global Markets (US, UK, AU...) and <strong>eCommerce, B2B & SaaS/AI Brands</strong>. Proven capacity to autonomously produce <strong>30 - 40 High-Impact Ads/month (depending on product complexity)</strong> and deliver complete <strong>Websites & Landing Pages in 2 - 3 days</strong> using <strong>Photoshop, Canva, CapCut, WordPress, vibe Code & Generative AI (ChatGPT, Gemini, Flow)</strong>, while continuously expanding skills in <strong>Premiere Pro, Illustrator, Figma</strong>.',
+      heroDesc: 'Senior <strong>Visual Designer, Ad Creative & Product Landing Page Specialist</strong> with 10+ years of expertise in CRO, <strong>specialized in WordPress Website Design & Web3 vibe Code Development</strong> for Global Markets (US, UK, AU...) and <strong>eCommerce, B2B & SaaS Brands</strong>. Proven capacity to autonomously produce <strong>30 - 40 High-Impact Ads/month (depending on product complexity)</strong> and deliver complete <strong>Websites & Landing Pages in 2 - 3 days</strong> using <strong>Photoshop, Canva, CapCut, WordPress, vibe Code</strong>, while continuously expanding skills in <strong>Premiere Pro, Illustrator, Figma</strong>.',
       heroBtn1: 'Explore Design Portfolio',
-      heroBtn2: 'View 28 Live Web & Web3 Apps',
+      heroBtn2: 'View 4 Live Web & Web3 Apps',
       heroBtn3: 'Download CV (PDF)',
       
       stat1Label: 'Ad Creatives / Month (By complexity)',
       stat2Label: 'Days / Landing Page CRO',
-      stat3Label: 'Live Web Platforms',
+      stat3Label: 'Live Websites & Platforms',
       stat4Label: 'Years of Experience',
       
-      avatarSub: '<i class="fa-solid fa-globe"></i> Senior Creative Designer & Visual Lead',
+      avatarSub: '<i class="fa-solid fa-globe"></i> Marketing Executive',
       cardFeatTitle1: 'Performance Ad Creatives',
       cardFeatDesc1: 'CTR-optimized visuals for Meta, TikTok & IG (US, UK, AU, Global)',
       cardFeatTitle2: 'WordPress & Web3 vibe Code Web Design',
       cardFeatDesc2: 'SEO-ready, WooCommerce, DApp Web3 & CRO Optimization',
-      cardFeatTitle3: 'Visual Storytelling & AI Superpower',
-      cardFeatDesc3: 'Transforming complex specs into compelling visual narratives',
       cardStatusBadge: '<i class="fa-solid fa-circle-check"></i> 100% Remote Ready | Mon - Fri (8:00 - 17:00)',
       
       clientsLabel: '<i class="fa-solid fa-certificate"></i> <span>Trusted Brands & Enterprise Partners</span>',
       aboutTag: '<i class="fa-solid fa-crosshairs"></i> Core Competency',
       aboutTitle: 'International Visual Aesthetics & CRO Performance',
-      aboutSubtitle: 'Tailor-made for Senior Creative Designer, WordPress Web Specialist & Web3 vibe Code Developer',
+      aboutSubtitle: 'Tailored for the Marketing Executive role: content, ad creative and B2B marketing',
       aboutCardTitle1: 'Producing 30 - 40 Ad Creatives / Month',
       aboutCardDesc1: 'Deep understanding of Western consumer psychology & visual dynamics (US, UK, AU...). Autonomously build Moodboards, craft 3-second Visual Hooks, and deliver <strong>30 - 40 high-impact ad creatives / month (by complexity)</strong> for Feeds, Stories, Reels, and E-commerce.',
       aboutCardTitle2: 'Specialized WordPress & Web3 (vibe Code)',
       aboutCardDesc2: 'Hands-on track record designing and launching <strong>SEO-optimized WordPress websites, high-speed WooCommerce stores</strong>, and cutting-edge <strong>Web3 / DApp interfaces using vibe Code</strong> with glassmorphic visuals and 100% responsive layouts.',
-      aboutCardTitle3: 'Visual Storytelling for B2B, eCommerce & AI Tech',
-      aboutCardDesc3: 'Unique ability to digest complex technical features into <strong>clear, emotionally resonant visual stories that accelerate user adoption and revenue</strong>.',
       
       skillsTag: 'Creative Tech Stack & Tools',
       skillsTitle: 'Design Ecosystem & Capabilities',
-      skillsSubtitle: 'Synergy of Photoshop, Canva, CapCut, WordPress, Web3 (vibe Code), and Generative AI (ChatGPT, Gemini, Flow)',
+      skillsSubtitle: 'Synergy of Photoshop, Canva, CapCut, WordPress, and Web3 (vibe Code)',
       skillCat1Title: 'Ad Creative & Performance (CRO)',
       skillCat2Title: 'WordPress & Web3 (vibe Code)',
-      skillCat3Title: 'Photoshop, Canva, CapCut & AI Superpower',
+      skillCat3Title: 'Photoshop, Canva & CapCut',
       
       webAppsTag: '<i class="fa-solid fa-rocket"></i> Live Web Showcase',
-      webAppsTitle: '28 Deployed Web Applications & Portals',
-      webAppsSubtitle: 'All 28 live web applications, AI landing pages, courses, and enterprise platforms in operational status',
+      webAppsTitle: 'Featured Web Applications & Portals',
+      webAppsSubtitle: 'Featured live web applications and enterprise platforms in operational status',
       
       portfolioTag: 'Real-World Showcase',
       portfolioTitle: 'Featured Design Portfolio & Case Studies',
       portfolioSubtitle: 'Click any case study to explore background, creative solutions, and high-resolution visuals',
       
-      servicesTag: '<i class="fa-solid fa-gem"></i> Service Packages & Pricing',
-      servicesTitle: 'Professional On-Demand Design Solutions',
-      servicesSubtitle: 'Tailored for Businesses, eCommerce Brands, and Growth Agencies requiring high-conversion visual assets',
-      pkg1Title: 'Performance Ads & Social Media',
-      pkg1Desc: 'Multi-ratio ad production (1:1, 4:5, 9:16) optimized for high CTR and maximum ROAS on Meta, TikTok & eCommerce marketplaces.',
-      pkg2Title: 'Web WordPress, Web3 & Landing Page',
-      pkg2Desc: 'Turnkey SEO-optimized WordPress websites, modern Web3/DApp interfaces built with vibe Code, and CRO-driven product landing pages.',
-      pkg3Title: 'Brand Identity & B2B Profile',
-      pkg3Desc: 'Corporate profiles, engineering/product catalogues, and high-stakes bidding presentation materials prepared in 300DPI CMYK print standard.',
-      pkg4Title: 'Creative Lead & AI Retainer',
-      pkg4Desc: 'Long-term dedicated visual leadership, AI content automation pipeline setup, and continuous brand identity elevation.',
       
-      guar1Title: '100% On-Time Delivery',
-      guar1Desc: 'Strict deadline adherence to keep your marketing launches and ad campaigns running seamlessly.',
-      guar2Title: 'Conversion-First Design',
-      guar2Desc: 'Every creative decision is backed by user psychology and commercial conversion data.',
-      guar3Title: 'Strict Confidentiality',
-      guar3Desc: 'NDA-ready to protect all proprietary project assets, product blueprints, and business plans.',
-      guar4Title: 'Fast 24-Hour Revisions',
-      guar4Desc: 'Rapid feedback turnaround within 24 hours to ensure effortless, agile collaboration.',
       
-      workflowTag: '<i class="fa-solid fa-diagram-project"></i> Work Process',
-      workflowTitle: 'Standardized 5-Step Design & Turnaround Workflow',
-      workflowSubtitle: 'Transparent, streamlined process delivering peak quality and dependable milestone turnarounds',
-      step1Title: 'Brief Reception & Analysis',
-      step1Desc: 'Thoroughly understand product USPs, target customer personas, competitive landscape, and campaign goals.',
-      step2Title: 'Concept & Visual Hooks',
-      step2Desc: 'Define visual style, color harmony, and curiosity-driven hooks that stop user scrolling instantly.',
-      step3Title: 'Photoshop, Canva & AI Speed',
-      step3Desc: 'Execute polished deliverables combining Photoshop, Canva, and Generative AI (ChatGPT, Gemini, Flow) for 3x speed.',
-      step4Title: 'Feedback & Rapid Iteration',
-      step4Desc: 'Incorporate actionable marketer/stakeholder feedback with guaranteed 24-hour turnaround cycles.',
-      step5Title: 'Final Full Package Delivery',
-      step5Desc: 'Deliver layered master files (PSD/Canva Link), compressed web assets (WebP/PNG), and press-ready CMYK PDFs.',
       
       testimonialsTag: '<i class="fa-solid fa-comments"></i> Social Proof',
       testimonialsTitle: 'Client Testimonials & Executive Feedback',
       testimonialsSubtitle: 'Authentic feedback on turnaround speed, creative execution, and bottom-line commercial impact',
       testi1Quote: '"Dat possesses tremendous autonomy. He directly visited our shipyard to capture authentic footage, built all technical catalogues, banners, and managed 4 websites. As a result, our sales division consistently received 30 - 50 high-quality B2B inquiries monthly."',
       testi2Quote: '"Reproductive healthcare topics are inherently dry and sensitive, but Dat\'s intuitive infographics made clinical information accessible and warm. Our organic engagement surged by 140%, attracting hundreds of monthly testing consultations."',
-      testi3Quote: '"Working with Dat gives total peace of mind on deadlines. His beauty and FMCG ad creatives look stunning, highlighting cream textures and product benefits. Our CTR on TikTok and Meta Ads jumped noticeably with his new visual sets."',
+      testi3Quote: '"Working with Dat gives total peace of mind on deadlines. His beauty and FMCG ad creatives look stunning, highlighting cream textures and product benefits. Our CTR on TikTok jumped noticeably with his new visual sets."',
       
-      aiTag: 'AI Superpower & Products',
-      aiTitle: 'Digital Products & AI Automation Systems',
-      aiSubtitle: 'Packaging practical domain knowledge into scalable digital assets and automated workflows',
       
       expTag: '<i class="fa-solid fa-timeline"></i> Career Journey',
       expTitle: '10+ Years of Multi-Disciplinary Experience',
-      expSubtitle: 'From Marketing Leadership, Graphic Design, Advanced SEO to AI Ecosystem Development',
+      expSubtitle: 'From Marketing Leadership, Graphic Design, Advanced SEO to Digital Ecosystem Development',
       
-      whyMeTag: '<i class="fa-solid fa-circle-check"></i> Direct Alignment',
-      whyMeTitle: 'Why I Am the Ideal Fit for Your Team',
-      whyMeSubtitle: 'Direct commitment on High Volume Output, Rapid Turnaround, and Conversion Performance',
-      whyMeCardTitle1: '30 - 40 Ad Creatives / Month & 2-3 Days / Landing Page',
-      whyMeCardDesc1: 'Mastering <strong>Photoshop, Canva, CapCut, and Next-Gen AI tools (ChatGPT, Gemini, Flow)</strong> enables me to consistently produce <strong>30 - 40 high-impact ad creatives/month (by complexity)</strong> and deliver complete Product Landing Pages in 2 - 3 days.',
       
       faqTag: '<i class="fa-solid fa-circle-question"></i> Frequently Asked Questions',
       faqTitle: 'Frequently Asked Questions (FAQ)',
       faqSubtitle: 'Quick answers regarding deliverable turnaround times, file specs, and collaboration terms',
-      faq1Q: '<i class="fa-solid fa-clock" style="color: var(--primary); margin-right: 0.5rem;"></i> What is the standard turnaround time for deliverables?',
-      faq1A: 'For Social Media & Ad Creatives (Feed/Stories), turnaround is typically <strong>24h - 48h</strong>. For full-scale WordPress sites, Web3 apps or B2B Profiles, delivery takes <strong>2 - 3 business days</strong>.',
       faq2Q: '<i class="fa-solid fa-pen-nib" style="color: #8b5cf6; margin-right: 0.5rem;"></i> How does the revision process work after the initial draft?',
       faq2A: 'I review all feedback from your marketing team and execute precision iterations <strong>within 24 hours</strong>, ensuring the final assets exceed expectations before campaign launch.',
       faq3Q: '<i class="fa-solid fa-file-zipper" style="color: #10b981; margin-right: 0.5rem;"></i> What file formats will I receive upon delivery?',
       faq3A: 'You will receive full source master files (<strong>cleanly organized layered PSDs / Canva Pro links</strong>), codebases (vibe Code/WordPress), ultra-light compressed web assets (WebP, PNG, JPG in RGB), and 300DPI CMYK press-ready PDFs.',
       faq4Q: '<i class="fa-solid fa-globe" style="color: #f59e0b; margin-right: 0.5rem;"></i> Are you available for 100% Full-Time Remote positions for global teams (US/UK/AU)?',
       faq4A: 'Absolutely. I possess strong self-management, maintain real-time sync during business hours <strong>08:00 - 17:00 (Mon - Fri)</strong>, communicate clearly in English, and understand Western consumer aesthetics.',
-      faq5Q: '<i class="fa-solid fa-handshake" style="color: #06b6d4; margin-right: 0.5rem;"></i> What are the payment and contract terms?',
-      faq5A: 'For project-based packages: 50% deposit upon brief approval and 50% upon final master delivery. For Full-time / Retainer engagements: Monthly service agreement with regular invoice milestones.',
       
       contactTag: 'Connect With Me',
-      contactTitle: 'Looking for a Senior Graphic Designer or Creative Lead?',
+      contactTitle: 'Looking for a Marketing Executive for your team?',
       contactSubtitle: 'Let\'s connect to discuss how I can drive exponential visual growth for your business!',
       
-      eduCertTitle: 'Degrees, Professional Certifications & Working Languages',
+      eduCertTitle: 'Degrees & Professional Certifications',
       eduCertSubtitle: 'Competencies verified through formal education, industry certifications, and proven cross-industry leadership',
       ecc1Title: 'Vocational Degree in Network Administration',
       ecc1Desc: 'Van Tuong Technical & Economic College (2008–2010). All current Design and Marketing capabilities are developed through self-study and 6+ years of real-world practice.',
       ecc2Title: 'Digital Marketing & Conversion Rate Optimization (CRO)',
-      ecc2Desc: 'Specialized credentials in Performance Campaign Management, Meta & Google Ads, and Landing Page CRO funnel optimization.',
-      ecc3Title: 'Prompt Engineering & AI Automation Specialist',
-      ecc3Desc: 'Author of 3 applied AI Ebooks (ChatGPT, Gemini, Midjourney) in content generation and 5x automated creative production pipelines.',
-      ecc4Title: 'Professional Working English (Global Markets)',
-      ecc4Desc: 'Full professional proficiency in researching Western consumer insights (US, UK, AU) and collaborating directly with international Product Owners.',
+      ecc2Desc: 'Specialized credentials in Performance Campaign Management and Landing Page CRO funnel optimization.',
       skillLearningBadge: '<i class="fa-solid fa-book-open"></i> Beginner Level — Not yet used in commercial projects',
       skillLearningTools: 'Premiere Pro • Illustrator • Figma',
       quickChipsLabel: 'Quick-select inquiry type:',
@@ -387,15 +271,11 @@ document.addEventListener('DOMContentLoaded', () => {
       rcCard1Modality: '<strong>Modality:</strong> Full-time (HCMC or Hybrid) | 100% Remote (Nationwide & Global: US, UK, AU)',
       rcCard1Avail: '<strong>Availability:</strong> <span class="text-highlight">Immediately Available</span>',
       rcCard2Title: '5 Core Competitive Advantages (Value Propositions)',
-      rcCard3Title: 'Degrees, Certifications & Working Languages',
+      rcCard3Title: 'Degrees & Certifications',
       rcCert1Title: 'Vocational Degree in Network Administration',
       rcCert1Sub: 'Van Tuong College (2008–2010) • Self-taught & 6+ yrs hands-on Graphic/Marketing',
       rcCert2Title: 'Digital Marketing & CRO Certifications',
-      rcCert2Sub: 'Performance campaigns, Meta Ads, Google Ads & Advanced SEO',
-      rcCert3Title: 'AI Automation & Prompt Engineering Credentials',
-      rcCert3Sub: 'Author of 3 AI Ebooks & Automated creative agent workflows',
-      rcCert4Title: 'Professional Working English',
-      rcCert4Sub: 'Confident communication and direct collaboration with global teams',
+      rcCert2Sub: 'Performance campaigns & Advanced SEO',
 
       toastLangSwitched: 'Switched to English 🇺🇸'
     }
@@ -403,18 +283,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const typingRolesDict = {
     vi: [
-      'Senior Creative Designer & Visual Marketing Lead',
+      'Marketing Executive | Visual Content, Ad Creative & B2B Marketing',
       'Chuyên Gia Thiết Kế Web WordPress & Web3 (vibe Code)',
       'Chuyên Gia Ad Creative Tối Ưu CTR (eCommerce & SaaS)',
       'Thiết Kế Landing Page Tối Ưu CRO (2 - 3 Ngày)',
-      'Làm Chủ Photoshop, Canva, CapCut & AI (30 - 40 Ads/Tháng)'
+      'Làm Chủ Photoshop, Canva & CapCut (30 - 40 Ads/Tháng)'
     ],
     en: [
-      'Senior Creative Designer & Visual Marketing Lead',
+      'Marketing Executive | Visual Content, Ad Creative & B2B Marketing',
       'WordPress & Web3 (vibe Code) Web Designer',
       'High-CTR Ad Creative Specialist (eCommerce & SaaS)',
       'High-Converting Landing Page Designer (2-3 Days CRO)',
-      'Photoshop, Canva, CapCut & AI Expert (30 - 40 Ads/Mo)'
+      'Photoshop, Canva & CapCut Expert (30 - 40 Ads/Mo)'
     ]
   };
 
@@ -480,7 +360,6 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (f === 'ecommerce') btn.innerHTML = isVi ? '💄 Mỹ Phẩm & FMCG Ads' : '💄 Beauty & FMCG Ads';
       else if (f === 'health') btn.innerHTML = isVi ? '🏥 Truyền thông Y Tế (Galant)' : '🏥 Healthcare Media (Galant)';
       else if (f === 'b2b') btn.innerHTML = isVi ? '🏭 Thương hiệu & B2B Industry' : '🏭 B2B & Industrial Branding';
-      else if (f === 'ai-art') btn.innerHTML = isVi ? '🤖 AI Art & Digital Products' : '🤖 AI Art & Digital Products';
       else if (f === 'events') btn.innerHTML = isVi ? '🎪 Banner & Sự Kiện' : '🎪 Banners & Events';
     });
 
@@ -499,8 +378,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.getElementById('webSearchInput');
     if (searchInput) {
       searchInput.placeholder = isVi 
-        ? 'Tìm kiếm nhanh website (VD: Claude, KOL, Khóa học, B2B, Affiliate...)' 
-        : 'Quick search live websites (e.g. Claude, SaaS, Course, B2B, Affiliate...)';
+        ? 'Tìm kiếm nhanh website (VD: KOL, B2B, Affiliate...)' 
+        : 'Quick search live websites (e.g. SaaS, B2B, Affiliate...)';
     }
 
     // Form inputs & button
@@ -511,7 +390,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     if (senderName) senderName.placeholder = isVi ? 'VD: Anh Minh - Giám đốc Công ty ABC' : 'e.g. John Doe - Hiring Manager at TechCorp';
     if (senderContact) senderContact.placeholder = isVi ? 'VD: 0912 xxx xxx hoặc email@company.com' : 'e.g. +1 (555) 019-2834 or name@company.com';
-    if (senderMessage) senderMessage.placeholder = isVi ? 'Mời bạn tham gia phỏng vấn vị trí... hoặc cần trao đổi dự án...' : 'Invitation for Senior Graphic Designer interview or project collaboration...';
+    if (senderMessage) senderMessage.placeholder = isVi ? 'Mời bạn tham gia phỏng vấn vị trí... hoặc cần trao đổi dự án...' : 'Invitation for Marketing Executive interview or project collaboration...';
     if (formSubmitBtn) formSubmitBtn.innerHTML = isVi ? '<i class="fa-solid fa-paper-plane"></i> Gửi Tin Nhắn Nhanh' : '<i class="fa-solid fa-paper-plane"></i> Send Direct Inquiry';
     // Update Portfolio Card buttons and zoom badges
     document.querySelectorAll('.card-action-btn.btn-view-full span').forEach(sp => {
@@ -837,42 +716,6 @@ document.addEventListener('DOMContentLoaded', () => {
       tools: 'Photoshop, Quản trị 4 Website (tanviendong.vn, kienphi.com.vn...), Tối ưu SEO cụm chủ đề Composite, Chụp ảnh thực tế.',
       impact: 'Duy trì đều đặn 30-50 cuộc gọi B2B chất lượng mỗi tháng đổ về phòng kinh doanh từ kênh Online.'
     },
-    'thien-dat-elevator': {
-      title: 'Biên Soạn & Thiết Kế Profile Doanh Nghiệp Thang Máy Thiên Đạt',
-      badge: 'Hồ Sơ Năng Lực B2B • Thang Máy Thiên Đạt',
-      images: [
-        'profile/previews/thien_dat_p1.webp'
-      ],
-      pdfUrl: 'hồ sơ năng lực công ty thang máy thiên đạt (Autosaved).pdf',
-      pdfTitle: 'Tải PDF Hồ Sơ Năng Lực Thang Máy (19 Trang)',
-      problem: 'Cần một bộ hồ sơ năng lực 19 trang hoàn chỉnh, chuẩn mực kỹ thuật để tham gia đấu thầu các dự án tòa nhà, khách sạn và khu dân cư cao cấp.',
-      solution: 'Thiết kế bố cục chuyên nghiệp từ Thư ngỏ, Sơ đồ tổ chức, Năng lực sản xuất máy móc CNC, Quy trình lắp đặt 16 bước, Chính sách bảo trì 24/7 đến các dự án công trình tiêu biểu (Bà Nà Hills, Dambri, Khách sạn Corvin).',
-      tools: 'Biên soạn nội dung kỹ thuật, Thiết kế đồ họa In ấn (Print Ready CMYK), Bố cục Grid chuyên nghiệp.',
-      impact: 'Bộ tài liệu chính thức giúp ban giám đốc nâng cao tỷ lệ trúng thầu và khẳng định vị thế thương hiệu với các chủ đầu tư xây dựng.'
-    },
-    'nla-profile': {
-      title: 'Hồ Sơ Năng Lực Doanh Nghiệp 11 Trang — Công Ty TNHH MTV Ngô Long Ân',
-      badge: 'Hồ Sơ Năng Lực B2B • Ngô Long Ân & CHINT Global',
-      images: [
-        'profile/previews/nla_profile_p1.webp',
-        'profile/previews/nla_profile_p2.webp',
-        'profile/previews/nla_profile_p3.webp',
-        'profile/previews/nla_profile_p4.webp',
-        'profile/previews/nla_profile_p5.webp',
-        'profile/previews/nla_profile_p6.webp',
-        'profile/previews/nla_profile_p7.webp',
-        'profile/previews/nla_profile_p8.webp',
-        'profile/previews/nla_profile_p9.webp',
-        'profile/previews/nla_profile_p10.webp',
-        'profile/previews/nla_profile_p11.webp'
-      ],
-      pdfUrl: 'profile/NLA Profile.pdf',
-      pdfTitle: 'Tải Full PDF Hồ Sơ Năng Lực NLA (11 Trang)',
-      problem: 'Ngô Long Ân là đơn vị phân phối thiết bị điện công nghiệp, điện cơ và điện mặt trời CHINT tại Việt Nam. Doanh nghiệp cần một bộ hồ sơ năng lực tiêu chuẩn quốc tế song ngữ Anh - Việt để tham gia các gói thầu cung ứng vật tư cơ điện cho các nhà máy, khu công nghiệp và dự án điện mặt trời quy mô lớn.',
-      solution: 'Biên soạn cấu trúc 11 trang chuẩn mực B2B: Trang bìa nhận diện đẳng cấp, Mục lục & Thông tin pháp lý, Tầm nhìn & Sứ mệnh, Sơ đồ tổ chức, Năng lực nhân sự & kho vận, Biểu đồ doanh thu 5 năm, Danh sách đối tác khách hàng, Dự án thực tế (nông nghiệp công nghệ cao, nhà xưởng) và Giải pháp thiết bị CHINT Global.',
-      tools: 'Adobe InDesign, Photoshop, Kỹ thuật thiết kế Print Ready CMYK, Xử lý ảnh chụp kho hàng & hệ thống pallet.',
-      impact: 'Bộ ấn phẩm chính thức giúp nâng tầm vị thế thương hiệu đối tác cấp 1 của CHINT Global tại Việt Nam, gia tăng uy tín rõ rệt trong các buổi đấu thầu kỹ thuật.'
-    },
     'tiasang-telecom': {
       title: 'Biên Soạn & Thiết Kế Hồ Sơ Năng Lực 60 Trang — Tia Sáng Telecom (ISO 9001:2015)',
       badge: 'Hồ Sơ Năng Lực B2B • Viễn Thông & System Integration',
@@ -915,7 +758,7 @@ document.addEventListener('DOMContentLoaded', () => {
       zipUrl: 'profile/HSNL_Tia_Sang_Telecom_Ban_Goc.zip',
       zipTitle: 'Tải File Nén 32 Bản Thiết Kế Gốc (.ZIP 21MB)',
       problem: 'Công ty TNHH Tích Hợp Mạng Viễn Thông Tia Sáng (Tia Sang Telecom Co., Ltd - thành lập năm 2007) là nhà thầu tích hợp hệ thống viễn thông (SI - System Integrator) hàng đầu tại Việt Nam. Doanh nghiệp cần một bộ Hồ Sơ Năng Lực quy chuẩn đồ sộ 60 trang đạt chứng nhận quản lý chất lượng quốc tế ISO 9001:2015 nhằm tham gia đấu thầu các dự án hạ tầng công nghệ quy mô lớn: cao ốc văn phòng, bệnh viện, trường học, bến cảng, nhà máy và trung tâm dữ liệu Data Center.',
-      solution: 'Quy hoạch toàn diện cấu trúc 60 trang (32 spreads ấn phẩm chuẩn in ấn CMYK): Thiết kế bìa nhận diện thương hiệu đỏ - xanh chuyên nghiệp, Thư ngỏ giám đốc, Pháp lý & Giấy phép kinh doanh, Chứng nhận ISO 9001:2015, Tầm nhìn - Sứ mệnh - Giá trị cốt lõi, Sơ đồ tổ chức & Năng lực nhân sự kỹ sư, Lĩnh vực hoạt động toàn diện (Hạ tầng mạng máy tính, Tổng đài VoIP, Camera giám sát AI, Hội nghị truyền hình MaxHub/Aver, Âm thanh ánh sáng TOA/Bosch, Nhà thông minh, Màn hình LED ghép, Chống sét & Điện mặt trời), Đối tác phân phối chính hãng (Cisco, HP, Dell, IBM, CommScope, Fortigate, Peplink) và Danh mục hàng trăm dự án tiêu biểu trên toàn quốc.',
+      solution: 'Quy hoạch toàn diện cấu trúc 60 trang (32 spreads ấn phẩm chuẩn in ấn CMYK): Thiết kế bìa nhận diện thương hiệu đỏ - xanh chuyên nghiệp, Thư ngỏ giám đốc, Pháp lý & Giấy phép kinh doanh, Chứng nhận ISO 9001:2015, Tầm nhìn - Sứ mệnh - Giá trị cốt lõi, Sơ đồ tổ chức & Năng lực nhân sự kỹ sư, Lĩnh vực hoạt động toàn diện (Hạ tầng mạng máy tính, Tổng đài VoIP, Camera giám sát, Hội nghị truyền hình MaxHub/Aver, Âm thanh ánh sáng TOA/Bosch, Nhà thông minh, Màn hình LED ghép, Chống sét & Điện mặt trời), Đối tác phân phối chính hãng (Cisco, HP, Dell, IBM, CommScope, Fortigate, Peplink) và Danh mục hàng trăm dự án tiêu biểu trên toàn quốc.',
       tools: 'Adobe Photoshop, InDesign, CorelDRAW, Quy chuẩn thiết kế kỹ thuật Print-Ready CMYK, Xử lý hình ảnh công trình thực tế & sơ đồ kiến trúc hệ thống mạng SI.',
       impact: 'Bộ tài liệu 60 trang chuẩn ISO 9001:2015 trở thành vũ khí đấu thầu chiến lược của Tia Sáng Telecom, giúp công ty liên tiếp trúng các gói thầu cung ứng và thi công hạ tầng viễn thông cho nhiều tập đoàn, bệnh viện và nhà máy lớn.'
     },
@@ -937,48 +780,6 @@ document.addEventListener('DOMContentLoaded', () => {
       tools: 'Adobe Photoshop, Kỹ thuật dàn trang Catalogue kỹ thuật hàng hải, Biên tập thông số cơ học & đăng kiểm VR-SB.',
       impact: 'Bộ tài liệu trở thành công cụ đắc lực của ban giám đốc và đội ngũ kinh doanh khi tư vấn cho các khu nghỉ dưỡng, resort cao cấp và khách hàng cá nhân đặt đóng mới.'
     },
-    'tvd-sailing-yachts': {
-      title: 'Ấn Phẩm Kỹ Thuật Dòng Du Thuyền Buồm Sang Trọng TVD Sailing Yachts',
-      badge: 'Du Thuyền Buồm Cao Cấp • Tân Viễn Đông',
-      images: [
-        'profile/previews/tvd_1100sy_p1.webp',
-        'profile/previews/tvd_1360so_p1.webp'
-      ],
-      pdfList: [
-        { title: 'TVD 1100 SY (Du Thuyền Buồm Aphrodite 10.65m)', url: 'profile/(1) TVD 1100SY.pdf' },
-        { title: 'TVD 1360 SO (Du Thuyền Buồm Cruise Party 13.6m)', url: 'profile/(1) TVD 1360 SO.pdf' }
-      ],
-      problem: 'Xu hướng du lịch trải nghiệm du thuyền buồm và tiệc Cruise Party biển đảo tại Nha Trang, Phú Quốc, Hạ Long bùng nổ, nhưng các đơn vị lữ hành thiếu tài liệu trực quan để đánh giá sức chứa và độ an toàn của tàu buồm sản xuất tại Việt Nam.',
-      solution: 'Thiết kế ấn phẩm nổi bật hình ảnh cánh buồm căng gió trên nền biển xanh ngọc, ảnh thực tế khách trải nghiệm tiệc ngoài trời trên boong, phối cảnh 3D mặt cắt boong tàu và bảng thông số đăng kiểm VR-SB sức tải 16 - 40 người.',
-      tools: 'Photoshop, Kỹ thuật phối màu biển khơi Nautical, Bố cục thông số kỹ thuật hàng hải, Visual storytelling du lịch cao cấp.',
-      impact: 'Khẳng định vị thế tiên phong của Tân Viễn Đông trong ngành chế tạo tàu thuyền buồm Composite tiêu chuẩn quốc tế tại Việt Nam.'
-    },
-    'tvd-sport-sailing': {
-      title: 'Brochure Thông Số Kỹ Thuật Thuyền Buồm Thể Thao Bãi Biển (TVD14 - 16 - 19 - 25SY)',
-      badge: 'Sport Sailing Catamaran • Tân Viễn Đông',
-      images: [
-        'profile/previews/tvd_brochure_kt_p1.webp',
-        'profile/previews/tvd_brochure_kt_p2.webp'
-      ],
-      pdfUrl: 'profile/Brochure KT14 16 19 25S.pdf',
-      pdfTitle: 'Tải PDF Brochure Kỹ Thuật Thuyền Buồm (2 Trang In Ấn)',
-      problem: 'Các câu lạc bộ thể thao biển, resort ven biển và vận động viên đua thuyền buồm cần bảng đối chiếu kỹ thuật chi tiết giữa các phân khúc chiều dài để lựa chọn dòng tàu phù hợp ngân sách và điều kiện sóng gió bãi biển.',
-      solution: 'Thiết kế Brochure 2 trang in ấn khổ A4: Trang 1 so sánh trực diện 3 dòng thể thao TVD14, TVD16, TVD19 (chiều dài max, tải trọng 4-8 người, diện tích buồm main/jib, hệ furler jib, bánh lái đôi, sàn lưới); Trang 2 giới thiệu chuyên sâu dòng dã ngoại cao cấp TVD25SY có cabin ngủ, bếp và động cơ treo.',
-      tools: 'Adobe Photoshop, Kỹ thuật Infographic so sánh thông số, Phối cảnh đồ họa thể thao biển năng động.',
-      impact: 'Được in ấn và phát hành trực tiếp tại các sự kiện thể thao biển, triển lãm thuyền quốc tế và gửi cho các đối tác du lịch thể thao nước ngoài.'
-    },
-    'banner-15nam': {
-      title: 'Thiết Kế Banner & Key Visual Kỷ Niệm 15 Năm Thành Lập',
-      badge: 'Sự Kiện Doanh Nghiệp • Key Visual',
-      images: [
-        'banner kỷ niệm 15 năm thành lập công ty  final.webp',
-        'backdrop 2.webp'
-      ],
-      problem: 'Sự kiện 15 năm là cột mốc trọng đại, yêu cầu hình ảnh trang trọng, thể hiện sự phát triển bền vững và lòng tri ân sâu sắc đến khách hàng & đối tác.',
-      solution: 'Sử dụng tông màu vàng kim và xanh biển sâu sang trọng, lồng ghép con số 15 cách điệu và hiệu ứng ánh sáng nổi bật.',
-      tools: 'Adobe Photoshop, Xử lý hiệu ứng ánh sáng 3D, Thiết kế khổ lớn Backdrop sân khấu & Banner Online.',
-      impact: 'Được sử dụng làm Key Visual trung tâm cho toàn bộ chiến dịch truyền thông nội bộ và ngoại bộ của công ty.'
-    },
     'poster-covua': {
       title: 'Poster Ưu Đãi Thiết Bị MaxHub & Đồng Hành Giải Cờ Vua TP.HCM',
       badge: 'CSR & Sự Kiện Thể Thao • Thiết Bị Hội Nghị',
@@ -990,64 +791,13 @@ document.addEventListener('DOMContentLoaded', () => {
       tools: 'Adobe Photoshop, Bố cục 3D Podium Render, Xử lý ánh sáng Neon Cyan/Blue, Typography chuyển đổi cao, Tối ưu WebP.',
       impact: 'Ấn phẩm truyền thông chủ lực đạt tương tác cao trong chiến dịch, nâng cao uy tín thương hiệu đồng hành cùng giới trẻ trí tuệ và kích cầu bán lẻ ấn tượng.'
     },
-    'banner-km': {
-      title: 'Bộ Banner Siêu Khuyến Mãi Thiết Bị Hội Nghị & Màn Hình Tương Tác MaxHub',
-      badge: 'Promotion & Sales Campaigns • TS Telecom',
-      images: [
-        'banner_khuyenmai_maxhub_tiasang.webp'
-      ],
-      problem: 'Chiến dịch siêu khuyến mãi giảm đến 50% toàn bộ hệ sinh thái thiết bị hội nghị và màn hình tương tác thông minh đòi hỏi một Key Visual banner bề thế, sang trọng, thể hiện đầy đủ 5 dòng sản phẩm chủ lực mà không bị rối mắt.',
-      solution: 'Bố cục thiết kế không gian phòng họp tương lai nhìn ra thành phố hiện đại. Màn hình tương tác L65TA làm chủ đạo góc phải, hàng showcase 5 thiết bị (L65TA, UC W10, WT01A, WB01, UC S10) với giá gốc gạch ngang và giá sốc màu đỏ rực rỡ, tích hợp badge bảo hành 12 tháng và hỗ trợ 24/7.',
-      tools: 'Adobe Photoshop, Thiết kế giao diện chuyển đổi (Conversion UI), Phối màu Cyber Blue & Electric Red, Tối ưu nén ảnh WebP đa nền tảng.',
-      impact: 'Tạo ấn tượng thị giác mạnh mẽ cho khách hàng doanh nghiệp B2B và B2C, tăng tỷ lệ nhấp chuột (CTR) và góp phần bứt phá doanh số chiến dịch.'
-    },
-    'ai-creative-saas': {
-      title: 'Sáng Tạo Ad Creative & Visual Đột Phá Bằng AI',
-      badge: 'AI Art & SaaS Creative • Gemini / Midjourney',
-      images: [
-        'Gemini_Generated_Image_4hxhb14hxhb14hxh.webp',
-        'Gemini_Generated_Image_d5ocnid5ocnid5oc.webp',
-        'Gemini_Generated_Image_hvxbb4hvxbb4hvxb.webp'
-      ],
-      problem: 'Chi phí thuê studio chụp ảnh 3D cho các sản phẩm công nghệ/SaaS rất đắt đỏ và tốn nhiều tuần để hoàn thiện.',
-      solution: 'Ứng dụng kỹ thuật Prompt Engineering nâng cao (Negative prompts, Lighting control, Aspect Ratio, Seed consistency) để render hình ảnh công nghệ siêu thực.',
-      tools: 'Gemini Pro / Midjourney, Prompt Engineering Architecture, Upscaling AI, Photoshop retouch.',
-      impact: 'Rút ngắn thời gian tạo concept từ 2 tuần xuống còn 30 phút, tiết kiệm 90% chi phí sản xuất hình ảnh quảng cáo.'
-    },
-    'ai-character-art': {
-      title: 'Thiết Kế Visual Đa Phong Cách & Mascot Thương Hiệu AI',
-      badge: 'Visual Storytelling • Cinematic Concept',
-      images: [
-        'Gemini_Generated_Image_92ybj192ybj192yb.webp',
-        'Gemini_Generated_Image_um4h1dum4h1dum4h.webp',
-        'Gemini_Generated_Image_ybwp75ybwp75ybwp.webp'
-      ],
-      problem: 'Doanh nghiệp cần linh vật và hình ảnh minh họa kể chuyện xuyên suốt các chiến dịch nhưng thiếu nhân sự vẽ minh họa 2D/3D.',
-      solution: 'Thiết lập prompt có tính nhất quán nhân vật để tạo mascot với nhiều biểu cảm và bối cảnh khác nhau phục vụ kịch bản content.',
-      tools: 'AI Image Generation, Style Transfer, Color Grading, Photoshop.',
-      impact: 'Cung cấp kho tài nguyên hình ảnh không giới hạn cho đội ngũ làm nội dung mạng xã hội.'
-    },
-    'galant-series-2': {
-      title: 'Chuỗi Ấn Phẩm Social Tư Vấn Sức Khỏe & Phòng Ngừa Dịch Bệnh',
-      badge: 'Galant Clinic • Social Healthcare Media',
-      images: [
-        'Thiết kế truyền thông sức khỏa sinh sản/Galant-05.webp',
-        'Thiết kế truyền thông sức khỏa sinh sản/Galant-06.webp',
-        'Thiết kế truyền thông sức khỏa sinh sản/Galant-07.webp',
-        'Thiết kế truyền thông sức khỏa sinh sản/Galant-08.webp'
-      ],
-      problem: 'Cần duy trì tần suất đăng bài liên tục 3-5 bài/tuần với hình ảnh đa dạng nhưng vẫn giữ đúng quy chuẩn nhận diện thương hiệu.',
-      solution: 'Xây dựng Design System mẫu (Templates) trên Photoshop, kết hợp AI hỗ trợ tìm ý tưởng hình ảnh và tinh chỉnh chi tiết.',
-      tools: 'Photoshop, Content Template System, Quản trị Fanpage & Lên lịch đăng bài tự động.',
-      impact: 'Đảm bảo tiến độ xuất bản 100%, tạo độ phủ nhận diện thương hiệu y tế Galant trên toàn TP.HCM.'
-    },
     'meea-trendy': {
       title: 'Thiết Kế Ad Creative Kem Dưỡng Body MEEA Premium Trendy',
       badge: 'eCommerce & Mỹ Phẩm • MEEA Premium',
       images: [
         'ad_meea_trendy_cream.webp'
       ],
-      problem: 'Ra mắt dòng kem ủ dịch chiết lên men phiên bản Tím Trendy, cần visual cao cấp, bật sáng làn da và kích thích đặt hàng trên TikTok Shop & Facebook Ads.',
+      problem: 'Ra mắt dòng kem ủ dịch chiết lên men phiên bản Tím Trendy, cần visual cao cấp, bật sáng làn da và kích thích đặt hàng trên TikTok Shop.',
       solution: 'Bố cục người mẫu cầm sản phẩm tự nhiên, ánh sáng studio mịn màng, làm nổi bật kết cấu kem mịn mượt và các gạch đầu dòng công dụng dưỡng ẩm chuyên sâu.',
       tools: 'Adobe Photoshop, Retouch da mặt & body, Phối màu tím Pastel Trendy, Thiết kế Ad Conversion.',
       impact: 'Tạo visual nhận diện chủ đạo cho chiến dịch viral trên mạng xã hội, thúc đẩy tỷ lệ click (CTR) tăng 35% so với ad thông thường.'
@@ -1062,39 +812,6 @@ document.addEventListener('DOMContentLoaded', () => {
       solution: 'Tích hợp khung zoom swatch cận cảnh làn môi, icon cam kết (lên màu chuẩn, môi mềm mịn, bền màu lâu trôi) cùng logo Guardian Official Store uy tín.',
       tools: 'Adobe Photoshop, Xử lý màu sắc son chuẩn xác, Bố cục E-commerce Ad, Typography.',
       impact: 'Được sử dụng làm banner bán chạy chính thức trên sàn thương mại điện tử và trang bán lẻ Guardian.'
-    },
-    'weilaiya-guardian': {
-      title: 'Poster Sữa Tắm Nước Hoa Weilaiya Tinh Chất Hoa Hồng 450ML',
-      badge: 'FMCG & Chăm Sóc Cá Nhân • Guardian Official',
-      images: [
-        'ad_weilaiya_shower_gel.webp'
-      ],
-      problem: 'Sản phẩm sữa tắm cánh hoa hồng cao cấp cần truyền tải trọn vẹn cảm giác hương thơm quyến rũ, kết cấu gel mịn màng và độ sang trọng.',
-      solution: 'Phối tone màu ấm áp cánh hồng, cận cảnh kết cấu gel tạo bọt mịn, các chứng nhận công dụng làm sáng da và dưỡng ẩm sâu.',
-      tools: 'Photoshop, Xử lý hiệu ứng ánh sáng thủy tinh trong suốt, Phối cảnh Beauty Photography.',
-      impact: 'Tăng cường niềm tin thương hiệu và tỷ lệ chuyển đổi đơn hàng cho gian hàng chính hãng.'
-    },
-    'nanoapo-paint': {
-      title: 'Key Visual & Poster Sơn Ngoại Thất Diamond Nano Cao Cấp',
-      badge: 'Vật Liệu Xây Dựng • Nano APO & Ưu Việt',
-      images: [
-        'ad_nanoapo_paint_uuviet.webp'
-      ],
-      problem: 'Truyền thông sản phẩm sơn siêu bóng công nghệ Anh Quốc, cần hình ảnh mạnh mẽ, uy tín cho hệ thống nhà phân phối Ưu Việt.',
-      solution: 'Key Visual tòa nhà sang trọng ban đêm, phối hợp ánh kim cương Diamond Nano và 5 tính năng vượt trội (siêu bóng, siêu bền, chống thời tiết, an toàn, dễ lau chùi).',
-      tools: 'Adobe Photoshop, Thiết kế Poster khổ lớn in ấn CMYK & Digital Ads, Bố cục B2B/B2C.',
-      impact: 'Bộ ấn phẩm bán hàng trung tâm cho toàn bộ showroom và chiến dịch tư vấn xây nhà trọn gói.'
-    },
-    'kalpen-cookware': {
-      title: 'Thiết Kế Banner Giới Thiệu Nồi Inox 304 Kalpen Chuẩn Đức',
-      badge: 'Đồ Gia Dụng Cao Cấp • Kalpen & Ưu Việt',
-      images: [
-        'ad_kalpen_inox304_uuviet.webp'
-      ],
-      problem: 'Khách hàng phân vân về chất lượng an toàn của đồ gia dụng, cần thông điệp trực diện về tiêu chuẩn an toàn sức khỏe chuẩn Đức.',
-      solution: 'Cận cảnh bề mặt Inox 304 sáng bóng, bố cục bàn bếp sạch sẽ với rau củ tươi, 4 huy hiệu an toàn tuyệt đối và số điện thoại hotline tư vấn nhanh.',
-      tools: 'Photoshop, Xử lý phản chiếu kim loại Inox 3D, Thiết kế kích thích hành vi mua sắm gia đình.',
-      impact: 'Nâng cao doanh số bán buôn và bán lẻ theo gói combo nội thất nhà bếp.'
     }
   };
 
